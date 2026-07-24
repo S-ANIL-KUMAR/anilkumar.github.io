@@ -581,18 +581,6 @@ footer {
         <span class="project-tag tag-green">Business Analytics</span>
       </div>
     </div>
-    <div class="project-card">
-      <span class="project-icon">📈</span>
-      <div class="project-name">Exploratory Data Analysis</div>
-      <p class="project-desc">End-to-end EDA using Pandas, NumPy, and Matplotlib. Identified trends, handled missing values, and extracted actionable business insights. Visual reports delivered to support data-driven decisions.</p>
-      <div class="project-tags">
-        <span class="project-tag tag-cyan">Python</span>
-        <span class="project-tag tag-purple">Pandas</span>
-        <span class="project-tag tag-purple">NumPy</span>
-        <span class="project-tag tag-amber">Matplotlib</span>
-      </div>
-    </div>
-  </div>
 </section>
 
 <!-- EXPERIENCE -->
